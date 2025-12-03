@@ -1,0 +1,13 @@
+# 웹 서버 프레임워크
+fastapi
+uvicorn[standard]
+
+# AI 모델 및 이미지 처리 라이브러리 (예시: TensorFlow 사용 시)
+tensorflow
+Pillow
+
+# GPT API 호출 라이브러리
+openai
+gunicorn
+python-multipart
+# ... (tensorflow, openai 등 다른 라이브러리)
